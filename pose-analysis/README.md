@@ -6,6 +6,8 @@ This experiment measures a projected knee angle and elapsed time from a side vie
 
 From this directory with Node 22.12 or newer, run `npm ci`, `npm run typecheck` and `npm test`. The tests use Node’s built-in TypeScript stripping and read the original squat test CSV in the parent repository. Run `python scripts/audit_legacy.py` to inspect the old split with the Python standard library.
 
+The [Blender handoff](blender/README.md) covers the isolated rig test, optional Human Generator bone mapping and a versioned interchange format for synthetic clips.
+
 The package exports a single TypeScript file. A separate client can copy `src/squat.ts` directly and record its upstream commit. Keep algorithm changes and tests here, then copy the tested source again.
 
 ## Integrate
