@@ -1,4 +1,10 @@
-## Model Overview and Design Choices
+# Goodform AI
+
+Start with [pose-analysis](pose-analysis/README.md) for the current on-device squat prototype, tests and dataset audit. It takes pose landmarks from a client, counts completed cycles and returns measurements without retaining images.
+
+## Original Keras experiments
+
+The description below covers the original 17-landmark model. The later squat export uses 8 landmarks. Check the [input and output contracts](pose-analysis/README.md#original-data) before reusing an artifact.
 
 The goal of this model is to classify poses based on the input pose landmarks data. The input data consists of 17 pose landmarks, and each landmark has an x-coordinate, y-coordinate, and a confidence score.
 

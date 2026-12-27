@@ -1,0 +1,17 @@
+{
+  "name": "@goodform/pose-analysis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/squat.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit --strict --noUncheckedIndexedAccess --target ES2022 src/squat.ts",
+    "test": "node --experimental-strip-types --test test/squat.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
